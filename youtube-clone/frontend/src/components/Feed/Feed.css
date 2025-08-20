@@ -1,0 +1,44 @@
+.feed {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  background-color: #121212; /* Dark background */
+}
+
+.card {
+  background-color: #181818;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.2s ease;
+  cursor: pointer;
+  color: #fff;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card-thumbnail {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.card-title {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 10px;
+}
+
+.card-channel {
+  font-size: 14px;
+  color: #aaa;
+  margin: 0 10px;
+}
+
+.card-meta {
+  font-size: 13px;
+  color: #777;
+  margin: 5px 10px 10px;
+}

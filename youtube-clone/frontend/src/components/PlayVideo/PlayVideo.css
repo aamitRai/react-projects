@@ -1,0 +1,144 @@
+.play-video {
+  background-color: #000;
+  color: #fff;
+  padding: 16px;
+  max-width: 900px;
+  margin: auto;
+  border-radius: 6px;
+}
+
+.play-video video {
+  width: 100%;
+  border-radius: 6px;
+  outline: none;
+}
+
+.play-video h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.play-video-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+.play-video-info .basic {
+  display: flex;
+  gap: 12px;
+  font-size: 14px;
+  color: #aaa;
+}
+
+.play-video-info span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.play-video-info img {
+  width: 24px;
+  height: 24px;
+  filter: invert(1); /* make icons white */
+  transition: transform 0.2s ease;
+}
+
+.play-video-info img:hover {
+  transform: scale(1.1);
+}
+
+.publisher {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.publisher img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.publisher span {
+  font-weight: 500;
+}
+
+.subscribe-btn {
+  background-color: red;
+  color: #fff;
+  padding: 6px 14px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.subscribe-btn:hover {
+  background-color: #cc0000;
+}
+
+.video-description {
+  margin-top: 15px;
+}
+
+.video-description p {
+  font-size: 14px;
+  margin: 4px 0;
+}
+
+.comment {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+  gap: 10px;
+}
+
+.comment img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+}
+
+.comment input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #444;
+  padding: 6px;
+  color: #fff;
+  outline: none;
+}
+
+.comment-list {
+  margin-top: 15px;
+}
+
+.comment-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.comment-item img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+}
+
+.comment-content span {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.comment-content p {
+  font-size: 14px;
+  color: #ccc;
+  margin: 2px 0 0;
+}

@@ -1,0 +1,20 @@
+.home-container {
+  display: flex;
+}
+
+.home-container > * {
+  flex-shrink: 0;
+}
+
+/* Sidebar stays fixed width */
+.sidebar {
+  width: 200px;
+  background-color: black;
+  color: white;
+}
+
+/* Feed takes remaining space */
+.feed {
+  flex: 1;
+  padding: 20px;
+}

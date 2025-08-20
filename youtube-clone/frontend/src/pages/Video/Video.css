@@ -1,0 +1,24 @@
+.play-container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.video-section {
+  flex: 0 0 70%; /* 70% width */
+}
+
+.recommended-section {
+  flex: 0 0 30%; /* 30% width */
+}
+
+/* Responsive: stack vertically on small screens */
+@media (max-width: 900px) {
+  .play-container {
+    flex-direction: column;
+  }
+  .video-section,
+  .recommended-section {
+    flex: 100%;
+  }
+}

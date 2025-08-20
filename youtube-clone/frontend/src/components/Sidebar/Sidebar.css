@@ -1,0 +1,53 @@
+.sidebar {
+  width: 200px;
+  transition: width 0.3s ease;
+  background-color: #000; /* Black background */
+  color: #fff; /* White text for contrast */
+  overflow: hidden;
+}
+
+.sidebar-closed {
+  width: 60px;
+  transition: width 0.3s ease;
+  background-color: #000; 
+  color: #fff; /* White text for contrast */
+
+  overflow: hidden;
+
+}
+
+.side-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.side-link img {
+  width: 24px;
+  height: 24px;
+}
+
+.sidebar-closed .side-link {
+  justify-content: center; /* Center icons in closed state */
+  padding: 8px 0;
+}
+
+.sidebar-closed .side-link p {
+  display: none;
+}
+
+.section-title {
+  padding: 10px;
+  font-weight: bold;
+  font-size: 14px;
+  color: #333;
+  white-space: nowrap;
+}
+
+hr {
+  margin: 8px 0;
+  border: none;
+  border-top: 1px solid #ccc;
+}
